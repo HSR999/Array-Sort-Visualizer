@@ -2,8 +2,6 @@
 
 An interactive web application to visualize popular sorting algorithms in real-time. Built to enhance understanding of algorithm behavior and performance.
 
-🌐 [Live Demo](https://prernaaaaaaaa.github.io/array-sort-visualizer/)
-
 ---
 
 ## 💡 Features
@@ -27,17 +25,3 @@ An interactive web application to visualize popular sorting algorithms in real-t
 - **Deployment:** GitHub Pages
 
 ---
-
-## 📸 Screenshots
-
-> *(You can add screenshots here if you'd like. Upload images to GitHub and use Markdown to embed.)*
-
----
-
-## 📂 How to Run Locally
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/prernaaaaaaaa/array-sort-visualizer.git
-   cd array-sort-visualizer
